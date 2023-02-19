@@ -13,7 +13,9 @@ Current roadmap:
   - ~~Microsoft teams.~~
   - ~~Microsoft Visual Studio Code.~~
   - ~~Obsidian.~~
-  - Adobe Reader DC (bit).
-  - Adobe Reader DC (64-bit).
+  - ~~Adobe Reader DC (64-bit).~~
+  - FireFox
+  - Google chrome
+  - Notepad++
 - Create a post about the project.
 - Create a "Wishlist" for requested packages.
